@@ -1,0 +1,20 @@
+# secrets / local environment
+.env
+venv/
+.venv/
+
+# python
+__pycache__/
+*.pyc
+
+# run artefacts
+output/
+logs/*
+!logs/.gitkeep
+*.sif
+
+# RAG corpora: the papers and the index built from their full text are not
+# redistributed; papers.txt lists the arXiv ids
+modular_MAS/*/corpus*/*.pdf
+modular_MAS/*/corpus*/index.json
+modular_MAS/*/corpus*/ingested.json

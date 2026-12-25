@@ -1,0 +1,26 @@
+# Client side only: vLLM runs in its own container (see vllm.slurm).
+# Versions tested with Python 3.13; Python >= 3.11 is required.
+
+# numerics
+numpy==2.4.6
+scipy==1.17.1
+sympy==1.14.0
+
+# agents and LLM backends
+langgraph==1.2.4
+langchain==1.3.6
+langchain-core==1.5.5
+langchain-openai==1.3.0
+langchain-ollama==1.1.0
+pydantic==2.13.4
+python-dotenv==1.2.2
+
+# literature retrieval
+langchain-mcp-adapters==0.3.0
+langchain-text-splitters==1.1.2
+mcp==1.27.2
+pypdf==6.13.2
+requests==2.34.2
+
+# optional: PNG drawing of the agent graph (needs the system graphviz headers)
+# pygraphviz==1.14
